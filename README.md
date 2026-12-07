@@ -1,1 +1,3 @@
 # cybol
+
+init

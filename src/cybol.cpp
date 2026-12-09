@@ -239,7 +239,7 @@ int main(int argc, char* argv[]) {
     encode['G'] = "<'";  encode['H'] = "['-"; encode['I'] = "L'";
     encode['J'] = "-)"; encode['K'] = "-/";  encode['L'] = "/_'";
     encode['M'] = "|..'";   encode['N'] = "_'|";   encode['O'] = "|-*";
-    encode['P'] = "[,"; encode['Q'] = ";-"; encode['R'] = "*-|";
+    encode['P'] = "[."; encode['Q'] = ";-"; encode['R'] = "*-|";
     encode['S'] = "[,-";  encode['T'] = "|'";    encode['U'] = "_|";
     encode['V'] = "|-'"; encode['W'] = "<-";  encode['X'] = "*(";
     encode['Y'] = "\"/,"; encode['Z'] = ">.";
